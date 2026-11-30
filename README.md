@@ -25,4 +25,3 @@ Open to DevOps, platform and SRE roles, remote or on-site.
 
 - [somasuntaram](https://github.com/lightechstack/somasuntaram): my portfolio site and its infrastructure. Astro on S3 and CloudFront, written in Terraform and deployed from GitHub Actions with OIDC. Four case studies. Not deployed yet.
 - [.github](https://github.com/lightechstack/.github): a reusable gitleaks workflow that every repository here calls, plus the security policy and pull request template.
-- [repo-template](https://github.com/lightechstack/repo-template): the starting point for new repositories, with secret scanning and the standard files already set up.
